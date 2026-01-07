@@ -1,7 +1,0 @@
-python generate_full_plan.py --preset carpet --force --xlsx-template
-python generate_full_plan.py --preset taxi --force --xlsx-template
-python generate_full_plan.py --preset coffee --force --xlsx-template
-streamlit run app.py
-
-python export_to_docx.py --input generated_full_plan.txt --output business_plan_kz.docx
-python export_to_docx.py --input generated_full_plan.txt --output business_plan_kz.docx --title "Открытие кофейни" --location "Алматы, Казахстан"
