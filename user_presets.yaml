@@ -1,0 +1,30 @@
+crypto_farming:
+  business_name: Crypto-One
+  business_type: other
+  product: Крипто Майнинг
+  customers: Крипто Биржи, Крипто Брокеры
+  location: Казахстан, Алматы
+  pricing: Криптомайнинг биткойна, продажа биткойна, когда он намайнится
+  costs: Электроэнергия
+  team: Команда из трех людей
+  funding: Заемные средства
+car_manufacturing:
+  business_name: Best Car
+  business_type: service
+  product: '   ремонт машин'
+  customers: розничные клиенты
+  location: Астана
+  pricing: Цена на ремонт машины зависит от заказа
+  costs: Заработная плата персонала, расходники, аренда
+  team: Необходим персонал для ремонта машин
+  funding: необходим кредит у банка
+drugstore:
+  business_name: HealthCorp
+  business_type: retail
+  product: Аптека в Алматы, для жителей города
+  customers: Жители города Алматы
+  location: Алматы, Алмалинский район
+  pricing: Цена на лекарства зависит от цены закупа
+  costs: Заработная плата персонала, электроэнергия, отопление, уборка
+  team: Четыре фармацевта, один управляющий, одна санитарка
+  funding: Кредит на оборотные средства и собственная средства на оборотные средства

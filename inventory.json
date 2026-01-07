@@ -1,0 +1,42 @@
+[
+  {
+    "name": "chapter 1, 2, 3.pdf",
+    "size_bytes": 6191173,
+    "modified_utc": "2007-07-04T05:27:26+00:00"
+  },
+  {
+    "name": "chapter 1, 2, 3.txt",
+    "size_bytes": 508194,
+    "modified_utc": "2025-12-30T13:15:23.264533+00:00"
+  },
+  {
+    "name": "chapter 4.pdf",
+    "size_bytes": 207438,
+    "modified_utc": "2007-07-03T16:50:02+00:00"
+  },
+  {
+    "name": "chapter 4.txt",
+    "size_bytes": 72852,
+    "modified_utc": "2025-12-30T13:15:23.490061+00:00"
+  },
+  {
+    "name": "chapter 6, 9.pdf",
+    "size_bytes": 2224816,
+    "modified_utc": "2009-12-05T08:24:50+00:00"
+  },
+  {
+    "name": "chapter 6, 9.txt",
+    "size_bytes": 219395,
+    "modified_utc": "2025-12-30T13:15:23.772059+00:00"
+  },
+  {
+    "name": "chapter 7.pdf",
+    "size_bytes": 423026,
+    "modified_utc": "2007-07-03T16:50:14+00:00"
+  },
+  {
+    "name": "chapter 7.txt",
+    "size_bytes": 237566,
+    "modified_utc": "2025-12-30T13:15:24.080059+00:00"
+  }
+]

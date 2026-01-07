@@ -1,0 +1,56 @@
+﻿{
+  "fields": {
+    "business_type": "",
+    "products_or_services": "",
+    "target_customers": "",
+    "pricing": "",
+    "costs_fixed": "",
+    "costs_variable": "",
+    "sales_channels": "",
+    "marketing_channels": "",
+    "team": "",
+    "funding_needs": "",
+    "location": ""
+  },
+  "presets": {
+    "services": {
+      "business_type": "Услуги",
+      "products_or_services": "Описание услуги",
+      "target_customers": "Частные клиенты/корпоративные",
+      "pricing": "Средний чек, модель оплаты",
+      "costs_fixed": "Аренда, зарплаты, ИТ",
+      "costs_variable": "Материалы, комиссии",
+      "sales_channels": "Сайт, рекомендации, партнеры",
+      "marketing_channels": "Контекст, соцсети, офлайн",
+      "team": "Роли и опыт",
+      "funding_needs": "Сумма и цель",
+      "location": "Город/район"
+    },
+    "retail": {
+      "business_type": "Розничная торговля",
+      "products_or_services": "Ассортимент товаров",
+      "target_customers": "Локальные покупатели",
+      "pricing": "Маржинальность, ценовой сегмент",
+      "costs_fixed": "Аренда, персонал, касса",
+      "costs_variable": "Закупка, логистика, потери",
+      "sales_channels": "Офлайн-магазин, маркетплейсы",
+      "marketing_channels": "Локальная реклама, акции",
+      "team": "Продавцы, управляющий",
+      "funding_needs": "Товарный запас, ремонт",
+      "location": "ТЦ/улица"
+    },
+    "small_manufacturing": {
+      "business_type": "Малое производство",
+      "products_or_services": "Продукт, мощность",
+      "target_customers": "B2B/B2C сегмент",
+      "pricing": "Себестоимость, маржа",
+      "costs_fixed": "Оборудование, аренда, персонал",
+      "costs_variable": "Сырье, энергия, логистика",
+      "sales_channels": "Дилеры, прямые продажи",
+      "marketing_channels": "Выставки, прямые контакты",
+      "team": "Технолог, продажи",
+      "funding_needs": "Оборудование, оборотка",
+      "location": "Промзона/цех"
+    }
+  }
+}

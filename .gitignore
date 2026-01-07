@@ -1,0 +1,57 @@
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Project specific - outputs
+outputs/
+out/
+_clean_text/
+
+# Generated files
+*.docx
+*.xlsx
+!financials_template.xlsx
+business_plan_kz.docx
+generated_full_plan.txt
+
+# Data files (source materials)
+data/raw/*.pdf
+data/processed/*.txt
+
+# RAG index and chunks
+rag/chunks*.jsonl
+rag/chunks*.csv
+rag/index/
+
+# Reports and logs
+*_report.json
+*.log
+
+# Temporary files
+*.tmp
+*.bak
